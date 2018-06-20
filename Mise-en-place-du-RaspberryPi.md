@@ -13,6 +13,9 @@ Deux options ce présente afin de mettre en place le raspberryPi:
 3. Lancer etcher.io, sélectionner l'image précédemment téléchargé et sélectionner la carte SD comme disque
 4. Flasher et attender :)  
 
+Si vous souhaitez créer une nouvelle image Voici la démarche à suivre sur Mac : 
+[https://computers.tutsplus.com/articles/how-to-clone-raspberry-pi-sd-cards-using-the-command-line-in-os-x--mac-59911](https://computers.tutsplus.com/articles/how-to-clone-raspberry-pi-sd-cards-using-the-command-line-in-os-x--mac-59911)
+
 ### Installation du système d'exploitation Raspbian lite sur le Raspberry
 
 **Liste des pré-requis :**
@@ -39,4 +42,3 @@ Afin de faciliter la tâches, un script existe afin d'executer toutes les comman
 2. Mettez le executable en tapant la commande : `sudo chmod a+x script_installation.sh`
 3. Executez le : `./script_installation.sh`
 4. Patientez le script prends facilement 20 minutes à s'exécuter. 
-
