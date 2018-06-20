@@ -1,6 +1,6 @@
 Deux options ce présente afin de mettre en place le raspberryPi: 
 
-### Restaurer à partir d'une copie
+### Option A : Restaurer à partir d'une image existante
 
 **Liste des pré-requis :**
 * Une carte microSD 8Go ou plus
@@ -16,7 +16,7 @@ Deux options ce présente afin de mettre en place le raspberryPi:
 Si vous souhaitez créer une nouvelle image Voici la démarche à suivre sur Mac : 
 [https://computers.tutsplus.com/articles/how-to-clone-raspberry-pi-sd-cards-using-the-command-line-in-os-x--mac-59911](https://computers.tutsplus.com/articles/how-to-clone-raspberry-pi-sd-cards-using-the-command-line-in-os-x--mac-59911)
 
-### Installation du système d'exploitation Raspbian lite sur le Raspberry
+### Option B : Installation du système d'exploitation Raspbian lite sur le Raspberry
 
 **Liste des pré-requis :**
 * Une carte microSD 8Go ou plus
@@ -38,7 +38,7 @@ Si vous souhaitez créer une nouvelle image Voici la démarche à suivre sur Mac
 8. **IMPORTANT!** Toujours dans la configuration allez dans interface Options > SSH  et activer le.
 9. Redémarrez.
 
-### Installation des dépendances
+#### Installation des dépendances
 Afin de faciliter la tâches, un script existe afin d'executer toutes les commandes nécessaires pour installer les dépendances :
  
 **Étapes :** 
