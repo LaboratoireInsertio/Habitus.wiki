@@ -25,6 +25,9 @@ Si vous souhaitez créer une nouvelle image Voici la démarche à suivre sur Mac
 * Clavier + écran + raspberry connecté sur le réseau via câble ethernet
 * alimentation usb pour le RaspberryPi
 
+
+**Étapes :**
+
 1. Télécharger le système d’exploitation Raspian stretch lite sur le site officiel de Raspberry [https://www.raspberrypi.org/downloads/raspbian](https://www.raspberrypi.org/downloads/raspbian)/
 2. Connectez le Raspberry  PI avec la carte SD sur un écran + souris + clavier + câble réseau ethernet
 3. Lancer l'application etcher.io, sélectionner l'image raspbian lite précédemment téléchargé et sélectionner la carte SD comme disque de destination
@@ -36,7 +39,9 @@ Si vous souhaitez créer une nouvelle image Voici la démarche à suivre sur Mac
 9. Redémarrez.
 
 ### Installation des dépendances
-Afin de faciliter la tâches, un script existe afin d'executer toutes les commandes nécessaires pour installer les dépendances : 
+Afin de faciliter la tâches, un script existe afin d'executer toutes les commandes nécessaires pour installer les dépendances :
+ 
+**Étapes :** 
 1. Depuis le terminal sur le raspberry tapez la ligne suivante pour récupérer le script: 
 `wget https://raw.githubusercontent.com/LaboratoireInsertio/Habitus/develop/script_installation.sh`
 2. Mettez le executable en tapant la commande : `sudo chmod a+x script_installation.sh`
