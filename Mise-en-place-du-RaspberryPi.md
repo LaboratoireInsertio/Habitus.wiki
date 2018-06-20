@@ -3,7 +3,7 @@ Deux options ce présente afin de mettre en place le raspberryPi:
 ### Restaurer à partir d'une copie
 
 **Liste des pré-requis :**
-* Une carte SD 8Go ou plus
+* Une carte microSD 8Go ou plus
 * Un lecteur de carte
 * L'application [etcher.io](https://etcher.io) d'installé
 
@@ -19,7 +19,7 @@ Si vous souhaitez créer une nouvelle image Voici la démarche à suivre sur Mac
 ### Installation du système d'exploitation Raspbian lite sur le Raspberry
 
 **Liste des pré-requis :**
-* Une carte SD 8Go ou plus
+* Une carte microSD 8Go ou plus
 * Un lecteur de carte
 * L'application [etcher.io](https://etcher.io) d'installé
 * Clavier + écran + raspberry connecté sur le réseau via câble ethernet
