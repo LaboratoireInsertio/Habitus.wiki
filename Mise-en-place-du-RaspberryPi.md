@@ -1,10 +1,5 @@
 Deux options ce présente afin de mettre en place le raspberryPi: 
 
-**Liste des pré-requis :**
-* Une carte SD 8Go ou plus
-* Un lecteur de carte
-* L'application [etcher.io](https://etcher.io) d'installé
-
 ### Restaurer à partir d'une copie
 
 **Liste des pré-requis :**
