@@ -1,4 +1,4 @@
-Metabase est une plateforme open source permettant de paramétrer et visualiser les données présentes dans une base de données MongoDB. Il est possible de visualiser les données actuellement enregistrer  à partir de ce lien : [http://138.197.140.245:3000/public/dashboard/45319466-318a-42cb-b5e0-38e05220f62e](http://138.197.140.245:3000/public/dashboard/45319466-318a-42cb-b5e0-38e05220f62e)
+Metabase est une plateforme open source permettant de paramétrer et visualiser les données présentes dans une base de données MongoDB. 
 
 Afin d'accéder à un plus grand nombre de fonctionnalités, il est obligatoire d'avoir un compte sur la plateforme.  Vous pouvez en faire la demande sur **Slack channel #habitus**
 
