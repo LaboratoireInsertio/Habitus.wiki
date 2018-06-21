@@ -11,3 +11,7 @@ Vous pouvez voir l'activités des senseurs en temps réel en allant sur cette pa
 ## connection sur le Raspberrypi avec Cloud9
 Il est possible d'accéder aux codes sur le raspberry, l'arduino et le terminal avec cloud9 qui est installé directement sur le raspberry. Si vous n'êtes pas sur le réseau insertion : <http://insertio.dlinkddns.com:8383/> ou si vous y êtes <http://192.168.0.108:8383>
 
+## Activer / Désactivé les lumières et tints
+Si vous souhaitez désactiver les lumières et les tints vous pouvez le faire en étant sur le réseau local de insertio : 
+* Désactivez : http://192.168.0.108:8844/off
+* Activez : http://192.168.0.108:8844/on
