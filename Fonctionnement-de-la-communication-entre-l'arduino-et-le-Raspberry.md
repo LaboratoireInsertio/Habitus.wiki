@@ -29,3 +29,14 @@ Voici la nom des senseurs que nous réceptionnons :
 Les informations sont reçu sous le format suivant : `nom_du_senseur:valeur`
 Pour limiter le nombre de transfert de données, des conditions sont mise en place pour directement dans le code arduino. Vous pouvez le retrouvez dans le git `arduino/sketchbook/habitus.ino`
 
+Une fois les données reçus, elle sont directement transmise vers le serveur digitalOcean pour être stocké et l'état des senseurs sont enregistré dans l'objet global suivant : 
+```
+global.sensors = {
+  cellUp : 0,
+  cellDown : 0,
+  pir : 0,
+  globalSound : 0,
+  loudSound : 0,
+  globalActivity : 0,
+}
+```
