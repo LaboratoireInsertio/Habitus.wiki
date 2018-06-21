@@ -3,9 +3,8 @@ Metabase est une plateforme open source permettant de paramétrer et visualiser 
 Afin d'accéder à un plus grand nombre de fonctionnalités, il est obligatoire d'avoir un compte sur la plateforme.  Vous pouvez en faire la demande sur **Slack channel #habitus**
 
 
-## Démarrer Metabase au lancement du serveur
-Un script et normalement présent sur le serveur pour lancer Metabase à son démarrage. Il ce trouve être dans le dossier `/etc/init.d/script_launch_metabase.sh`
-
+## Lancement de Metabase au démarrage du serveur
+Un script et normalement présent sur le serveur pour lancer Metabase à son démarrage. Il ce trouve être dans le dossier `/etc/init.d/script_launch_metabase.sh` il contient la simple ligne suivante : `screen -d -S metabase -m java -jar ~/metabase/metabase.jar`
 
 
 ## Démarrer l'application manuellement
