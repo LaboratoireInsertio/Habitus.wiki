@@ -15,3 +15,6 @@ Il est possible d'accéder aux codes sur le raspberry, l'arduino et le terminal 
 Si vous souhaitez désactiver les lumières et les tints vous pouvez le faire en étant sur le réseau local de insertio : 
 * Désactivez : http://192.168.0.108:8844/off
 * Activez : http://192.168.0.108:8844/on
+
+
+Si vous souhaitez avoir les identifiants pour accédez aux différentes applications / plateformes, merci de communiquez sur slack channel #habitus
