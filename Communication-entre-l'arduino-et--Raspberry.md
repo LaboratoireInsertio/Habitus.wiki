@@ -42,4 +42,4 @@ global.sensors = {
 ```
 
 Pour plus d'information sur le transfert des données vers le serveur DigitalOcean, c'est ici : 
-<https://github.com/LaboratoireInsertio/Habitus/wiki/Fonctionnement-de-la-communication-Raspberry-vers-DigitalOcean>
+<https://github.com/LaboratoireInsertio/Habitus/wiki/Communication--entre-Raspberry-et-DigitalOcean>
