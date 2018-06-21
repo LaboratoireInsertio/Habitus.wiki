@@ -14,3 +14,6 @@
 3. Avant de pousser le code il est important d'arrêter l'application node qui à une communication serial établi. Pour ce faire tapez la ligne de commande : `pm2 stop rasp`
 4. En tapant la commande `make upload clean` vous allez automatiquement compiler le fichier habitus.ino, le pousser sur l'arduino et nettoyer.
 5. N'oubliez pas de relancer l'Application en tapant `pm2 start rasp`
+
+
+Pour plus d'informations sur arduino-mk voici un tutoriel en video : <https://www.youtube.com/watch?v=qAM2S27FWAI>
