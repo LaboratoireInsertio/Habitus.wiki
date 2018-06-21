@@ -40,3 +40,5 @@ global.sensors = {
   globalActivity : 0,
 }
 ```
+
+Pour plus d'information sur le transfert des données vers le serveur DigitalOcean, c'est ici : 
