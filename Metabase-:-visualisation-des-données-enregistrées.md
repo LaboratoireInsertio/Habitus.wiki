@@ -2,8 +2,8 @@ Metabase est une plateforme open source permettant de paramétrer et visualiser 
 
 Afin d'accéder à un plus grand nombre de fonctionnalités, il est obligatoire d'avoir un compte sur la plateforme.  Vous pouvez en faire la demande sur **Slack channel #habitus**
 
-* Lien pour se connecter à Metabase : [http://138.197.140.245:3000](http://138.197.140.245:3000)
-* Lien pour visualiser le dashboard : <http://138.197.140.245:3000/public/dashboard/45319466-318a-42cb-b5e0-38e05220f62e>
+* Connection à Metabase : [http://138.197.140.245:3000](http://138.197.140.245:3000)
+* Dashboard public : <http://138.197.140.245:3000/public/dashboard/45319466-318a-42cb-b5e0-38e05220f62e>
 
 ## Lancement de Metabase au démarrage du serveur
 Un script et normalement présent sur le serveur pour lancer Metabase à son démarrage. Il ce trouve être dans le dossier `/etc/init.d/script_launch_metabase.sh` il contient la simple ligne suivante : `screen -d -S metabase -m java -jar ~/metabase/metabase.jar`
