@@ -17,4 +17,6 @@ Si vous souhaitez désactiver les lumières et les tints vous pouvez le faire en
 * Activez : http://192.168.0.108:8844/on
 
 
-Si vous souhaitez avoir les identifiants pour accédez aux différentes applications / plateformes, merci de communiquez sur slack channel #habitus
+***
+
+**Si vous souhaitez avoir les identifiants pour accéder aux différentes applications / plateformes, merci de communiquer sur slack channel #habitus**
