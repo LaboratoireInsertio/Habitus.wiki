@@ -1,7 +1,7 @@
 La communication entre l'arduino et le raspberry est faite grâce aux modules serialport. 
 
 
-## Transmission Raspberry -> Arduino :
+## Transmission Raspberry \<-> Arduino :
 La fonction principale faisant la communication ce retrouve dans le fichier serialport.js et ce nomme sendToMega.
 Afin de réduire la transmission de paquet entre les deux appareils, voici la forme du message envoyé.
 
@@ -19,7 +19,7 @@ Afin de réduire la transmission de paquet entre les deux appareils, voici la fo
 * allume tous les tints : `<t:1:1:1:1:1:1:1:1>`
 * allume les tints 1 et 3 : `<t:1:0:1:0:0:0:0:0>`
 
-## Transmission Arduino -> Raspberry :
+## Transmission Arduino \<-> Raspberry :
 Afin de recevoir les informations des senseurs, dans le fichier serialport.js nous écoutons les données envoyé par l'arduino via serial `parser.on('data', (data) =>`. 
 Voici la nom des senseurs que nous réceptionnons : 
 * **sensSoundGlobal** : Senseur analogue de captation de son, présent à coté du bureau
